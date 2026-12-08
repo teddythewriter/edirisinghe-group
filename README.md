@@ -1,16 +1,20 @@
 # Edirisinghe Group
 
-Draft website for Edirisinghe Group: Edirisinghe Rent a Car, Lahan Super and Lalani Printers.
+Website for Edirisinghe Group: Edirisinghe Rent a Car, Lahan Super and Lalani Printers.
 
-A single static page (`index.html`) with Tailwind via CDN. No build step. Open `index.html` in a browser, with the `img/` folder beside it.
+A static site: `index.html`, `styles.css` and `img/`. No server and no build needed to run it. Open `index.html` in a browser.
 
-## Placeholders to replace before going live
-- WhatsApp numbers: the `WA` list in the script at the bottom of `index.html` (country code, no `+` or spaces)
-- Contact names: the three `[Name to confirm]` lines
-- Group story paragraph
-- Phone number 036 225 4860 is shared by all three businesses for now
-- EG monogram (`img/eg-monogram.png`) is cut from a concept sheet; replace with the original vector logo
-- Remove the draft banner and the `noindex` meta tag when launching
+## Editing
+- Content is all in `index.html`.
+- Styles are Tailwind. After changing classes in `index.html`, rebuild the CSS:
+  `npx tailwindcss@3.4.17 -c tailwind.config.js -i tailwind.input.css -o styles.css --minify`
+- Deploys: connect this repo to Cloudflare Pages (no build command, output directory `/`) and every push to `main` goes live.
+
+## To do
+- WhatsApp numbers for each business (the page uses phone calls for now)
+- Name of a contact person per business
+- Group story in the owner's words
+- Replace `img/eg-monogram.png` with the original vector logo, and regenerate `img/favicon.png`, `img/apple-touch-icon.png` and `img/og-preview.png`
 
 ## Brand
 Navy `#0B1C3F`, gold `#C5A059`, Cormorant Garamond and Montserrat. Accents: Rent a Car `#E03A3E`, Lahan Super `#228B22`, Lalani Printers `#4B0082`.
