@@ -1,0 +1,5 @@
+# Files that are not part of the website and should not be served publicly
+README.md
+tailwind.config.js
+tailwind.input.css
+.assetsignore
