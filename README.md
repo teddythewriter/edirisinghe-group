@@ -8,7 +8,7 @@ A static site. Everything that is published lives in `public/` (`index.html`, `s
 - Content is all in `public/index.html`.
 - Styles are Tailwind. After changing classes in `index.html`, rebuild the CSS:
   `npx tailwindcss@3.4.17 -c tailwind.config.js -i tailwind.input.css -o public/styles.css --minify`
-- Deploys: Cloudflare Workers Builds runs `npx wrangler deploy` on every push to `main`. `wrangler` is pinned in `package.json` so builds are reproducible; update the pin deliberately.
+- Deploys: Cloudflare Pages, connected to this repo. Build command: none. Output directory: `public`. Every push to `main` goes live; other branches get a preview address.
 
 ## To do
 - WhatsApp numbers for each business (the page uses phone calls for now)

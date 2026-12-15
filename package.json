@@ -1,8 +1,0 @@
-{
-  "name": "edirisinghe-group",
-  "private": true,
-  "description": "Edirisinghe Group website. wrangler is pinned so builds are reproducible.",
-  "devDependencies": {
-    "wrangler": "4.171.1"
-  }
-}
