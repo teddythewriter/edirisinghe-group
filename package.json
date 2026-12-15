@@ -1,0 +1,8 @@
+{
+  "name": "edirisinghe-group",
+  "private": true,
+  "description": "Edirisinghe Group website. wrangler is pinned because an unpinned latest release broke deploys on 2026-12-15.",
+  "devDependencies": {
+    "wrangler": "4.171.1"
+  }
+}

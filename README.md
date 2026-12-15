@@ -2,13 +2,13 @@
 
 Website for Edirisinghe Group: Edirisinghe Rent a Car, Lahan Super and Lalani Printers.
 
-A static site: `index.html`, `styles.css` and `img/`. No server and no build needed to run it. Open `index.html` in a browser.
+A static site. Everything that is published lives in `public/` (`index.html`, `styles.css`, `img/`, `_headers`). Nothing outside `public/` is served. Open `public/index.html` in a browser to view it.
 
 ## Editing
-- Content is all in `index.html`.
+- Content is all in `public/index.html`.
 - Styles are Tailwind. After changing classes in `index.html`, rebuild the CSS:
-  `npx tailwindcss@3.4.17 -c tailwind.config.js -i tailwind.input.css -o styles.css --minify`
-- Deploys: connect this repo to Cloudflare Pages (no build command, output directory `/`) and every push to `main` goes live.
+  `npx tailwindcss@3.4.17 -c tailwind.config.js -i tailwind.input.css -o public/styles.css --minify`
+- Deploys: Cloudflare Workers Builds runs `npx wrangler deploy` on every push to `main`. `wrangler` is pinned in `package.json` because the unpinned latest release broke deploys on 2026-12-15; update the pin deliberately.
 
 ## To do
 - WhatsApp numbers for each business (the page uses phone calls for now)
